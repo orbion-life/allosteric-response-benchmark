@@ -1,2 +1,2 @@
 numpy==2.0.2
-biopython==1.85
+biopython==1.89
