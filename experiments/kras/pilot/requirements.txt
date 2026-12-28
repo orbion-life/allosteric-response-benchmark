@@ -9,7 +9,7 @@ packaging==26.3
 pillow==12.3.0
 pluggy==1.6.0
 pyparsing==3.3.2
-pytest==8.3.5
+pytest==9.0.3
 python-dateutil==2.9.0.post0
 scipy==1.14.1
 six==1.17.0
